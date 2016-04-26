@@ -1,5 +1,9 @@
 # Welcome!
 
+* * *
+[Contents](https://github.com/PMaslowski/PictureAnalysis/wiki/Contents)
+* * *
+
 This repository contains project from HEXAGON company. It's a student project developed during completion of Technical University of Lodz subject from summer term 2015/2016.
 
 Projects consists of 2 parts:
