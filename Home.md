@@ -14,3 +14,7 @@ Projects consists of 2 parts:
 ## Web front
 
 ![](https://cloud.githubusercontent.com/assets/17686903/14816644/5c4ac2f0-0bb2-11e6-83ae-41d59238fd3b.png)
+
+Web front is a html page styled in css that embeds three.js in order to render geometry and jQuery for REST API.
+
+The list on the left allows choosing file for rendering. Range above defines how much compressed this file will be - the bigger compression the worse looking rendered view.
