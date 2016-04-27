@@ -19,10 +19,6 @@ Projects consists of 2 parts:
 
 Web front is a html page styled in css that embeds three.js in order to render geometry and jQuery for REST API.
 
-The list on the left allows choosing file for rendering. Range above defines how much compressed this file will be - the bigger compression the worse looking rendered view.
-
-In the big frame on the right selected point cloud is rendered. In there the user can select a part of it. After clicking button "COUNT VOLUME" volume of the selected area will be counted and viewed in box below together with calculation and measure error.
-
 ## RESTfull service
 
 Even though it's one C++ project it really consists of three parts:
