@@ -2,5 +2,5 @@
 [Contents](https://github.com/PMaslowski/PictureAnalysis/wiki/Contents)
 * * *
 
-[1. User Guide](https://github.com/PMaslowski/PictureAnalysis/wiki/Web-Front-:-1.-User-Guide) | 
+[Web Front](https://github.com/PMaslowski/PictureAnalysis/wiki/Web-Front) | [2. Web View](https://github.com/PMaslowski/PictureAnalysis/wiki/Web-Front-:-2.-Web-View)
 ------------ | -------------
