@@ -2,5 +2,6 @@
 1. [Useful links](https://github.com/PMaslowski/PictureAnalysis/wiki/Useful-links)
 1. [Web Front](https://github.com/PMaslowski/PictureAnalysis/wiki/Web-Front)
     1. [User Guide](https://github.com/PMaslowski/PictureAnalysis/wiki/Web-Front-:-1.-User-Guide)
+    1. [Web View](https://github.com/PMaslowski/PictureAnalysis/wiki/Web-Front-:-2.-Web-View)
 1. [RESTfull part of application](https://github.com/PMaslowski/PictureAnalysis/wiki/RESTfull-part-of-application)
 1. [Manager of .ply files : part of application](https://github.com/PMaslowski/PictureAnalysis/wiki/Manager-of-.ply-files-:-part-of-application)
