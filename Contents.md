@@ -6,5 +6,7 @@
     1. [Rendering with Three.js](https://github.com/PMaslowski/PictureAnalysis/wiki/Web-Front-:-3.-Rendering-with-Three.js)
     1. [jQuery for REST API](https://github.com/PMaslowski/PictureAnalysis/wiki/Web-Front-:-4.-jQuery-for-REST-API)
 1. [RESTfull part of application](https://github.com/PMaslowski/PictureAnalysis/wiki/RESTfull-part-of-application)
+    1. [Local server with Libevent](https://github.com/PMaslowski/PictureAnalysis/wiki/RESTfull-part-of-application:-1.-Local-server-with-Libevent)
+    1. [Casablanca](https://github.com/PMaslowski/PictureAnalysis/wiki/RESTfull-part-of-application:-2.-Casablanca)
 1. [Manager of .ply files : part of application](https://github.com/PMaslowski/PictureAnalysis/wiki/Manager-of-.ply-files-:-part-of-application)
 1. [Counting point cloud's volume : part of application](https://github.com/PMaslowski/PictureAnalysis/wiki/Counting-point-cloud's-volume-:-part-of-application)
