@@ -11,7 +11,7 @@ To obtain the above described surface every thousandth point is being projected.
 All points are added to the vector “pointsVector” and then are given as input to the method tetrahedralize.
 Tetrahedralize method is a method from tetgen library. It runs tetrahedralize of the entry points and return them with the edges connecting them in tetrahedrons. The method also has a parameter 'eQ', by which returned indexes of points that connect to the edges.
 
-With designated by tetrahedralizacje tetrahedra is calculated volume of the total area. Individual volume of the tetrahedron is calculated as follows:
+Individual volume of the tetrahedron is calculated as follows:
 The coordinates of vertices of tetrahedrons are use to calculate volume of the tetrahedrons. The volume of each tetrahedrons is given by volume formula V = sqrt(delta)/288, where variable delta is a determinant:
 
 ![Determinant](https://wikimedia.org/api/rest_v1/media/math/render/svg/2ee20acd112874f1f1cc04261a42fa1eb63b01f3)
