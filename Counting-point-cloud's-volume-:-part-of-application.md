@@ -5,6 +5,9 @@ After going through the UTM-conversion algorithm, points belonging to a selected
 Run_test method is started in the VolumeCounter class constructor. It takes the vector points of the selected surface as a parameter and returns a calculated volume. 
 
 To obtain the above described surface every thousandth point is being projected. In addition, every two-thousandth point is being projected to a height which is a half of the height between the base of the area and the projected point.
+
+![](https://scontent-fra3-1.xx.fbcdn.net/v/t35.0-12/13467896_1200326700000199_524571566_o.png?oh=bc8febb53b3708d647f03602d3989442&oe=576ACF89)
+
 All points are added to the vector “pointsVector” and then are given as input to the method tetrahedralize.
 Tetrahedralize method is a method from tetgen library. It runs tetrahedralize of the entry points and return them with the edges connecting them in tetrahedrons. The method also has a parameter 'eQ', by which returned indexes of points that connect to the edges.
 
